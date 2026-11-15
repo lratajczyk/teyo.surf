@@ -15,7 +15,7 @@ Plain HTML + CSS, no framework, no build step. Hosted on GitHub Pages.
 - `.github/workflows/pages.yml` publishes `main` to https://teyo.surf/ and `preview` to https://teyo.surf/preview/ (noindex). A push to either branch rebuilds both. Takes about a minute.
 - Pages source is set to **GitHub Actions**. The custom domain teyo.surf is set in repo Settings → Pages; DNS is at GoDaddy (A records to GitHub, `www` CNAME to lratajczyk.github.io). Do not touch MX/TXT/DKIM records: email (iCloud) and Kit depend on them.
 - Use relative links (`./`, `styles.css`, `images/…`), never root-absolute `/…`, so pages also work under `/preview/`.
-- `styles.css` and `main.js` are linked with a version (`?v=16`) on all six pages (en, pl, de × home, privacy). **Bump the number on every change to either file**, otherwise browsers keep the old copy for a while.
+- `styles.css` and `main.js` are linked with a version (`?v=17`) on all six pages (en, pl, de × home, privacy). **Bump the number on every change to either file**, otherwise browsers keep the old copy for a while.
 
 ## Brand
 
@@ -34,7 +34,7 @@ Plain HTML + CSS, no framework, no build step. Hosted on GitHub Pages.
 
 - Each home page has JSON-LD (Organization + WebSite + Product) in its own language. `llms.txt`, `robots.txt` (AI crawlers allowed, `/preview/` disallowed) and `sitemap.xml` sit at the root.
 - **When facts change (copy, features, contact, shipping, status), update the JSON-LD in all three home pages and `llms.txt` too.**
-- Dimensions, volume, weight, rider range and price are deliberately not published yet. Do not add or guess them until the owner gives them.
+- Board: 77 × 36 cm, 1.3 kg (given by the owner). Volume is not mentioned anywhere. Rider range and price are deliberately not published. Do not add or guess them until the owner says so.
 - Shipping: within the EU.
 
 ## Structure
@@ -44,6 +44,6 @@ Plain HTML + CSS, no framework, no build step. Hosted on GitHub Pages.
 - `privacy.html` — GDPR policy for the waitlist. Controller: AHOLA Łukasz Ratajczyk, NIP 5832995668. Processor: Kit. Data: email, first name, country. Update it if data collection or tools change.
 - `styles.css` — all styles. The Kit form overrides at the bottom use `!important` on purpose (Kit injects its own styles).
 - Kit form: JavaScript embed `data-uid="64d6f48a3a"`. Button text and placeholders are set in Kit, not here.
-- Photos: `images/photo-1..5.jpg` (grid), `images/feature-1..7.jpg` (carousel; renders from `../renders/` plus one artwork photo). A grey placeholder shows if a file is missing.
+- Photos: `images/photo-1..7.jpg` (grid; photo-1 is the whole board from below), `images/feature-1..7.jpg` (carousel; photos of the first board). A grey placeholder shows if a file is missing.
 - `images/og.jpg` (1200×630) is the link preview image (logo + title, rendered from HTML).
 - Logo: a linocut print, scanned (`../brand/logo-linocut-scan.jpg`, outside the site). Cut out with transparent paper and the print texture kept: `images/logo-mark.png` ("teyo", top bar), `images/logo-full.png` ("teyo .surf", footer). Favicons `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png` are the mark on white. Never redraw or retype the logo as text.

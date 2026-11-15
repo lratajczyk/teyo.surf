@@ -211,7 +211,7 @@ a:hover { opacity: .65; }
   overflow: hidden;
 }
 
-/* Mobile: first photo full width, then a 2 × 2 grid */
+/* Mobile: first photo full width, then pairs */
 .photos .photo:first-child { grid-column: 1 / -1; }
 
 .photo::before {
@@ -632,13 +632,13 @@ a:hover { opacity: .65; }
   .intro { padding: 112px 0 104px; }
   .intro__title { margin-bottom: 56px; }
 
-  /* Desktop: two large photos, then three */
+  /* Desktop: two large photos, then five */
   .photos {
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(10, 1fr);
     gap: 16px;
   }
   .photos .photo { grid-column: span 2; }
-  .photos .photo:nth-child(-n+2) { grid-column: span 3; }
+  .photos .photo:nth-child(-n+2) { grid-column: span 5; }
 
   .footer__grid {
     grid-template-columns: 1fr auto auto;
