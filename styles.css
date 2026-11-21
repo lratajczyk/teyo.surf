@@ -667,6 +667,71 @@ a:hover { opacity: .65; }
   }
 }
 
+/* Shop / preorder page */
+
+.intro .label { margin: 0 0 20px; }
+.intro .label + .intro__title { margin-bottom: 0; }
+
+.shop { padding: 0 0 var(--section); }
+.shop__grid { display: grid; gap: 32px; }
+.shop__photo { max-width: 560px; }
+
+.shop__panel { max-width: 440px; }
+.shop__price {
+  margin: 0;
+  font-size: clamp(40px, 6vw, 56px);
+  font-weight: 300;
+  letter-spacing: -.02em;
+  line-height: 1;
+  color: var(--black);
+}
+.shop__meta { margin: 12px 0 32px; color: var(--grey-1); }
+
+.shop__pay { margin: 0 0 32px; border-top: 1px solid var(--grey-4); }
+.shop__pay div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--grey-4);
+}
+.shop__pay dt { color: var(--grey-1); }
+.shop__pay dd { margin: 0; color: var(--black); }
+
+.shop__button { width: 100%; justify-content: center; margin-top: 0; }
+.shop__note { margin: 14px 0 0; font-size: 14px; color: var(--grey-1); }
+.shop__note + .shop__note { margin-top: 4px; }
+
+.shop-steps { padding: var(--section) 0; border-top: 1px solid var(--grey-4); }
+.shop-steps--tone { background: var(--grey-5); border-top: 0; }
+.shop-steps--tone + .shop-steps { border-top: 0; }
+
+.steps { margin: 0; padding: 0; list-style: none; display: grid; gap: 28px; max-width: 640px; }
+.steps li { display: grid; grid-template-columns: 48px 1fr; align-items: baseline; }
+.steps p { margin: 0; font-size: 18px; color: var(--black); }
+.steps__no { font-size: 13px; letter-spacing: .14em; color: var(--grey-2); }
+
+.specs { margin: 0; max-width: 640px; border-top: 1px solid var(--grey-3); }
+.specs div {
+  display: grid;
+  grid-template-columns: 9em 1fr;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--grey-3);
+}
+.specs dt { color: var(--grey-1); }
+.specs dd { margin: 0; color: var(--black); }
+.shop__more { margin: 24px 0 0; }
+
+.terms { max-width: 640px; }
+.terms p { margin: 0 0 1em; color: var(--black); }
+.terms p:last-child { margin: 0; }
+
+@media (min-width: 960px) {
+  .shop__grid { grid-template-columns: 7fr 5fr; gap: 64px; align-items: end; }
+  .shop__photo { max-width: none; }
+}
+
 /* Privacy page */
 
 .legal { padding: 40px 0 96px; }
