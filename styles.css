@@ -674,7 +674,22 @@ a:hover { opacity: .65; }
 
 .shop { padding: 0 0 var(--section); }
 .shop__grid { display: grid; gap: 32px; }
-.shop__photo { max-width: 560px; }
+.gallery { min-width: 0; max-width: 560px; }
+.gallery__track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+.gallery__track::-webkit-scrollbar { display: none; }
+.gallery__track .photo { flex: 0 0 100%; scroll-snap-align: start; }
+.gallery__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0 0;
+}
 
 .shop__panel { max-width: 440px; }
 .shop__price {
@@ -726,10 +741,11 @@ a:hover { opacity: .65; }
 .terms { max-width: 640px; }
 .terms p { margin: 0 0 1em; color: var(--black); }
 .terms p:last-child { margin: 0; }
+.terms p.terms__link { margin-top: 1.6em; }
 
 @media (min-width: 960px) {
-  .shop__grid { grid-template-columns: 7fr 5fr; gap: 64px; align-items: end; }
-  .shop__photo { max-width: none; }
+  .shop__grid { grid-template-columns: 7fr 5fr; gap: 64px; align-items: center; }
+  .gallery { max-width: none; }
 }
 
 /* Privacy page */
@@ -758,6 +774,13 @@ a:hover { opacity: .65; }
 .legal ul { padding-left: 1.1em; }
 .legal li { margin-bottom: 4px; }
 .legal .updated { color: var(--grey-2); font-size: 14px; margin: 0; }
+.legal .form-sample {
+  margin-top: 12px;
+  padding: 20px;
+  border: 1px solid var(--grey-4);
+}
+.legal .form-sample p { margin: 0 0 .8em; }
+.legal .form-sample p:last-child { margin: 0; color: var(--grey-1); font-size: 14px; }
 
 /* Kit form overrides
    Kit ships its own styles (and inline styles), so these use !important.

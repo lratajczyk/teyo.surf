@@ -54,6 +54,27 @@
     update();
   })();
 
+  /* Photo gallery (shop page): one photo at a time, arrows, counter, swipe */
+  document.querySelectorAll('.gallery').forEach(function (g) {
+    var track = g.querySelector('.gallery__track');
+    var count = g.querySelector('.features__count');
+    var items = track.children;
+    var total = String(items.length).padStart(2, '0');
+    function current() { return Math.round(track.scrollLeft / track.clientWidth); }
+    function update() {
+      count.textContent = String(Math.min(current(), items.length - 1) + 1).padStart(2, '0') + ' / ' + total;
+    }
+    g.querySelector('.gallery__nav').addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      var i = (current() + Number(b.dataset.dir) + items.length) % items.length;
+      track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
+    });
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+
   /* Photo lightbox. Each gallery (.photos grid, feature carousel) is browsed separately,
      with arrows, swipe or arrow keys, looping from last to first. */
   (function () {
@@ -92,7 +113,7 @@
 
     function open(fig) {
       if (!loaded(fig)) return;
-      var gallery = fig.closest('.photos, .features__track');
+      var gallery = fig.closest('.photos, .features__track, .gallery__track');
       items = Array.prototype.filter.call(gallery.querySelectorAll('.photo'), loaded);
       box.classList.toggle('lightbox--single', items.length < 2);
       step = 1;
@@ -102,7 +123,7 @@
 
     function go(d) { step = d; show(index + d); }
 
-    document.querySelectorAll('.photos .photo, .features__track .photo').forEach(function (fig) {
+    document.querySelectorAll('.photos .photo, .features__track .photo, .gallery__track .photo').forEach(function (fig) {
       var img = fig.querySelector('img');
       if (!img) return;
       fig.classList.add('photo--zoom');

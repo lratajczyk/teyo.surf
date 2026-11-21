@@ -28,7 +28,7 @@
   <meta property="og:locale" content="pl_PL">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="stylesheet" href="../styles.css?v=18">
+  <link rel="stylesheet" href="../styles.css?v=21">
 </head>
 <body>
   <a class="skip" href="#preorder">Przejdź do przedsprzedaży</a>
@@ -60,9 +60,36 @@
 
     <section class="shop" id="preorder" aria-label="Przedsprzedaż">
       <div class="wrap shop__grid">
-        <figure class="photo shop__photo reveal reveal--settle" data-label="Zdjęcie 1">
-          <img src="../images/photo-1.jpg" alt="Teyo Pump Pitahaya od spodu, z ręcznie rysowaną grafiką pitahai" width="1080" height="1440" onerror="this.remove()">
-        </figure>
+        <div class="gallery reveal" aria-label="Zdjęcia deski">
+          <div class="gallery__track" tabindex="0">
+            <figure class="photo" data-label="1">
+              <img src="../images/feature-1.jpg" alt="Deck z góry, z wpuszczonym gripem" width="1080" height="1440" onerror="this.remove()">
+            </figure>
+            <figure class="photo" data-label="2">
+              <img src="../images/feature-2.jpg" alt="Deck pod kątem, widoczny podwójny concave" width="1080" height="1440" loading="lazy" onerror="this.remove()">
+            </figure>
+            <figure class="photo" data-label="3">
+              <img src="../images/feature-3.jpg" alt="Zbliżenie na dwie skrzynki na foil w spodzie" width="1080" height="1440" loading="lazy" onerror="this.remove()">
+            </figure>
+            <figure class="photo" data-label="4">
+              <img src="../images/feature-4.jpg" alt="Spód pod kątem, z kanałami wzdłuż deski" width="1080" height="1440" loading="lazy" onerror="this.remove()">
+            </figure>
+            <figure class="photo" data-label="5">
+              <img src="../images/feature-5.jpg" alt="Ręcznie rysowana grafika na spodzie, zbliżenie" width="1080" height="1440" loading="lazy" onerror="this.remove()">
+            </figure>
+            <figure class="photo" data-label="6">
+              <img src="../images/feature-6.jpg" alt="Spód i krawędź pod kątem" width="1080" height="1440" loading="lazy" onerror="this.remove()">
+            </figure>
+            <figure class="photo" data-label="7">
+              <img src="../images/feature-7.jpg" alt="Cała deska, widok od spodu" width="1080" height="1440" loading="lazy" onerror="this.remove()">
+            </figure>
+          </div>
+          <div class="gallery__nav">
+            <button type="button" class="features__btn" data-dir="-1" aria-label="Poprzednie zdjęcie">&larr;</button>
+            <span class="features__count" aria-live="polite">01 / 07</span>
+            <button type="button" class="features__btn" data-dir="1" aria-label="Następne zdjęcie">&rarr;</button>
+          </div>
+        </div>
 
         <div class="shop__panel reveal" style="--d:1">
           <p class="shop__price">800 €</p>
@@ -99,7 +126,7 @@
         <div class="reveal" style="--d:1">
           <dl class="specs">
             <div><dt>Wymiary</dt><dd>77 × 36 cm</dd></div>
-            <div><dt>Waga</dt><dd>1,3 kg</dd></div>
+            <div><dt>Waga</dt><dd>1,3 kg ± 100 g. Każda deska jest laminowana ręcznie, więc waga może się nieznacznie różnić.</dd></div>
             <div><dt>Konstrukcja</dt><dd>Laminat węglowy na zamkniętokomórkowym rdzeniu PVC 80 kg/m³</dd></div>
             <div><dt>Mocowanie foila</dt><dd>Kompatybilne z SCS, puszki wzmocnione włóknem szklanym</dd></div>
             <div><dt>Pokład</dt><dd>Wtopiony grip, podwójny concave</dd></div>
@@ -118,6 +145,7 @@
           <p>Po dostawie masz 14 dni na zwrot deski, jak przy każdym zakupie przez internet w UE.</p>
           <p>Dostajesz fakturę za zaliczkę i za dopłatę.</p>
           <p>Pytania przed zamówieniem? Napisz na <a href="mailto:contact@teyo.surf">contact@teyo.surf</a> albo zadzwoń: <a href="tel:+48668366990">+48&nbsp;668&nbsp;366&nbsp;990</a>.</p>
+          <p class="terms__link"><a href="terms.html">Pełny regulamin sklepu</a></p>
         </div>
       </div>
     </section>
@@ -135,6 +163,7 @@
       </ul>
       <ul>
         <li><a href="privacy.html">Prywatność</a></li>
+        <li><a href="terms.html">Regulamin</a></li>
         <li class="footer__small">© 2026 Teyo</li>
       </ul>
     </div>
@@ -144,6 +173,17 @@
     </div>
   </footer>
 
-  <script src="../main.js?v=16" defer></script>
+  <dialog class="lightbox" aria-label="Zdjęcie">
+    <button type="button" class="lightbox__close" aria-label="Zamknij">&times;</button>
+    <button type="button" class="lightbox__arrow lightbox__arrow--prev" aria-label="Poprzednie zdjęcie">&larr;</button>
+    <button type="button" class="lightbox__arrow lightbox__arrow--next" aria-label="Następne zdjęcie">&rarr;</button>
+    <figure class="lightbox__stage">
+      <img class="lightbox__img" src="" alt="">
+      <figcaption class="lightbox__caption"></figcaption>
+    </figure>
+    <span class="lightbox__count" aria-live="polite"></span>
+  </dialog>
+
+  <script src="../main.js?v=17" defer></script>
 </body>
 </html>
