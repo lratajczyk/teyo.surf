@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://teyo.surf/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teyo.surf/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://teyo.surf/pl/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://teyo.surf/de/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://teyo.surf/pl/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teyo.surf/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://teyo.surf/pl/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://teyo.surf/de/"/>
@@ -18,15 +18,63 @@
   </url>
   <url>
     <loc>https://teyo.surf/de/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teyo.surf/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://teyo.surf/pl/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://teyo.surf/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://teyo.surf/"/>
   </url>
   <url>
+    <loc>https://teyo.surf/shop.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teyo.surf/shop.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://teyo.surf/pl/shop.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://teyo.surf/de/shop.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://teyo.surf/shop.html"/>
+  </url>
+  <url>
+    <loc>https://teyo.surf/pl/shop.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teyo.surf/shop.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://teyo.surf/pl/shop.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://teyo.surf/de/shop.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://teyo.surf/shop.html"/>
+  </url>
+  <url>
+    <loc>https://teyo.surf/de/shop.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teyo.surf/shop.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://teyo.surf/pl/shop.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://teyo.surf/de/shop.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://teyo.surf/shop.html"/>
+  </url>
+  <url>
+    <loc>https://teyo.surf/terms.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teyo.surf/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://teyo.surf/pl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://teyo.surf/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://teyo.surf/terms.html"/>
+  </url>
+  <url>
+    <loc>https://teyo.surf/pl/terms.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teyo.surf/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://teyo.surf/pl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://teyo.surf/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://teyo.surf/terms.html"/>
+  </url>
+  <url>
+    <loc>https://teyo.surf/de/terms.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teyo.surf/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://teyo.surf/pl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://teyo.surf/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://teyo.surf/terms.html"/>
+  </url>
+  <url>
     <loc>https://teyo.surf/privacy.html</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teyo.surf/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://teyo.surf/pl/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://teyo.surf/de/privacy.html"/>
@@ -34,7 +82,7 @@
   </url>
   <url>
     <loc>https://teyo.surf/pl/privacy.html</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teyo.surf/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://teyo.surf/pl/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://teyo.surf/de/privacy.html"/>
@@ -42,7 +90,7 @@
   </url>
   <url>
     <loc>https://teyo.surf/de/privacy.html</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://teyo.surf/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://teyo.surf/pl/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://teyo.surf/de/privacy.html"/>

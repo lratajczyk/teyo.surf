@@ -667,6 +667,15 @@ a:hover { opacity: .65; }
   }
 }
 
+/* Secondary link under the main action (home: waitlist) */
+.intro__alt {
+  display: block;
+  width: fit-content;
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--grey-1);
+}
+
 /* Shop / preorder page */
 
 .intro .label { margin: 0 0 20px; }

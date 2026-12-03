@@ -1,11 +1,14 @@
 # Teyo
 
-> Teyo is a small workshop on the Polish Baltic coast near Gdańsk that designs and builds pumpfoil boards by hand. Its first board, the Teyo Pump Pitahaya, is released as a first drop of five numbered boards. A waitlist is open for early access. Shipping within the European Union.
+> Teyo is a small workshop on the Polish Baltic coast near Gdańsk that designs and builds pumpfoil boards by hand. Its first board, the Teyo Pump Pitahaya, is released as a first drop of five numbered boards. The preorder is open on the website, with delivery in January–February 2027. Shipping within the European Union.
 
 ## The board: Teyo Pump Pitahaya
 
 - Edition: first drop, five boards, each numbered and signed.
-- Status: waitlist open; release date to be announced.
+- Status: preorder open; delivery January–February 2027. The preorder closes when all five boards are reserved.
+- Price: €800 including VAT, plus €25 shipping within the EU. Customers in Poland pay in złoty.
+- How the preorder works: a €400 deposit (1,750 zł in Poland) reserves a board; the balance of €425 including shipping (1,850 zł in Poland) is paid by a link sent by email when the board is ready. The deposit is refundable until the board ships.
+- Payment: Stripe (card, Apple Pay, Google Pay; BLIK for payments in złoty).
 - Construction: carbon skins over a dense, closed-cell 80 kg/m³ PVC foam core, reinforced under the foil boxes; does not soak up water.
 - Foil boxes: custom, fibreglass-reinforced, compatible with the SCS system.
 - Deck: custom grip set slightly into the deck (embedded, does not peel like a pad); double concave under the feet.
@@ -13,7 +16,7 @@
 - Artwork: drawn by hand by the shaper, a painter by training; no two boards look the same.
 - Dimensions: 77 × 36 cm.
 - Weight: 1.3 kg. Kept as low as possible by design, for less inertia when pumping.
-- Not yet published: rider weight range, price. Do not guess these; ask Teyo.
+- Not yet published: rider weight range. Do not guess it; ask Teyo.
 - Made in Poland. Shipping within the European Union.
 
 ## The workshop
@@ -22,7 +25,8 @@ Teyo is run by Łukasz, a painter by training and a shaper by trade. Every board
 
 ## How to buy or ask
 
-- Join the waitlist on the website (form on each language version), or email contact@teyo.surf.
+- Preorder on the shop page: https://teyo.surf/shop.html (Polish: https://teyo.surf/pl/shop.html, German: https://teyo.surf/de/shop.html).
+- Join the waitlist for the next boards on the website, or email contact@teyo.surf.
 - Phone: +48 668 366 990
 - Instagram: https://www.instagram.com/teyo.surf/
 
@@ -31,8 +35,10 @@ Teyo is run by Łukasz, a painter by training and a shaper by trade. Every board
 - [Teyo Pump Pitahaya, English](https://teyo.surf/): board, workshop, waitlist
 - [Teyo Pump Pitahaya, Polski](https://teyo.surf/pl/)
 - [Teyo Pump Pitahaya, Deutsch](https://teyo.surf/de/)
-- [Privacy policy](https://teyo.surf/privacy.html): waitlist data (email, first name, country), processed by Kit
+- [Preorder](https://teyo.surf/shop.html): price, deposit, delivery, how it works
+- [Terms of sale](https://teyo.surf/terms.html): ordering, deposit and balance, delivery, withdrawal, complaints
+- [Privacy policy](https://teyo.surf/privacy.html): waitlist and order data; processors Kit, Stripe, inFakt, courier
 
 ## Business
 
-AHOLA Łukasz Ratajczyk, NIP 5832995668, Gdańsk, Poland. Contact: contact@teyo.surf
+AHOLA Łukasz Ratajczyk, NIP 5832995668, ul. Akacjowa 27, 80-298 Leźno, Poland. Contact: contact@teyo.surf
