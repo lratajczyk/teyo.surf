@@ -7,7 +7,7 @@
 - Edition: first drop, five boards, each numbered and signed.
 - Status: preorder open; delivery January–February 2027. The preorder closes when all five boards are reserved.
 - Price: €800 including VAT, plus €25 shipping within the EU. Customers in Poland pay in złoty.
-- How the preorder works: a €400 deposit (1,750 zł in Poland) reserves a board; the balance of €425 including shipping (1,850 zł in Poland) is paid by a link sent by email when the board is ready. The deposit is refundable until the board ships.
+- How the preorder works: a €400 deposit (1,750 zł in Poland) reserves a board; the balance of €425 including shipping (1,850 zł in Poland) is paid by a link sent by email when the board is ready. The deposit is refundable until the board ships. A board bought as a gift comes with a printed postcard, posted on request.
 - Payment: Stripe (card, Apple Pay, Google Pay; BLIK for payments in złoty).
 - Construction: carbon skins over a dense, closed-cell 80 kg/m³ PVC foam core, reinforced under the foil boxes; does not soak up water.
 - Foil boxes: custom, fibreglass-reinforced, compatible with the SCS system.
