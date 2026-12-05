@@ -58,3 +58,4 @@ Plain HTML + CSS, no framework, no build step. Hosted on GitHub Pages.
 - Stripe Tax is off on purpose (all sales are taxed at Polish 23% VAT below the EU OSS threshold; invoices are issued in inFakt). Prices are VAT-inclusive.
 - The terms of service and privacy URLs are set in Stripe Settings → Business → Public details (Edit).
 - Withdrawal: 14 days; the refund wording in the terms refers to consumer law (the law requires refunding outbound shipping too); return shipping is at the customer's cost.
+- Custom boards (terms section 6): sold through an individual PDF offer (made outside the repo, never committed: it holds customer data) with one-off Payment Links, limit 1 payment each: deposit active, balance created inactive and switched on when the board is ready. The custom deposit is a *zadatek* (art. 394 KC), kept if the buyer cancels after work has begun; no 14-day withdrawal for custom-made goods (art. 38 ust. 1 pkt 3).

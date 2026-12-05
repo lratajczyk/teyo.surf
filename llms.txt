@@ -8,6 +8,7 @@
 - Status: preorder open; delivery January–February 2027. The preorder closes when all five boards are reserved.
 - Price: €800 including VAT, plus €25 shipping within the EU. Customers in Poland pay in złoty.
 - How the preorder works: a €400 deposit (1,750 zł in Poland) reserves a board; the balance of €425 including shipping (1,850 zł in Poland) is paid by a link sent by email when the board is ready. The deposit is refundable until the board ships. A board bought as a gift comes with a printed postcard, posted on request.
+- Custom boards: made to order on request, based on an individual offer with a deposit payment link. The deposit for a custom board is a down payment, kept if the buyer cancels after work has begun. The 14-day right of withdrawal does not apply to custom-made boards.
 - Payment: Stripe (card, Apple Pay, Google Pay; BLIK for payments in złoty).
 - Construction: carbon skins over a dense, closed-cell 80 kg/m³ PVC foam core, reinforced under the foil boxes; does not soak up water.
 - Foil boxes: custom, fibreglass-reinforced, compatible with the SCS system.
@@ -36,7 +37,7 @@ Teyo is run by Łukasz, a painter by training and a shaper by trade. Every board
 - [Teyo Pump Pitahaya, Polski](https://teyo.surf/pl/)
 - [Teyo Pump Pitahaya, Deutsch](https://teyo.surf/de/)
 - [Preorder](https://teyo.surf/shop.html): price, deposit, delivery, how it works
-- [Terms of sale](https://teyo.surf/terms.html): ordering, deposit and balance, delivery, withdrawal, complaints
+- [Terms of sale](https://teyo.surf/terms.html): ordering, deposit and balance, custom boards, delivery, withdrawal, complaints
 - [Privacy policy](https://teyo.surf/privacy.html): waitlist and order data; processors Kit, Stripe, inFakt, courier
 
 ## Business
